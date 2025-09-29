@@ -12,7 +12,7 @@ print('The server is ready to recive')
 #{"Command":"Add","num1":"1","num2":"3"}
 #{"Command":"Subtract","num1":"1","num2":"3"}
 #{"Command":"Random","num1":"1","num2":"30"}
-#{"Command":"exir"}
+#{"Command":"exit"}
 
 def Service(socket:socket):
     while True:
